@@ -1,0 +1,21 @@
+club_id,club_name,season,attacking_style,possession_orientation,defensive_orientation,counterattacking_style,tactical_flexibility,historical_prestige,historical_success,fan_culture,global_popularity,community_identity,youth_development,financial_ambition,squad_building_philosophy,managerial_stability,underdog_identity,rivalry_intensity,expectation_pressure,trophy_expectations
+C01,Arsenal,2026/27,4,4,5,2,4,5,5,4,5,3,4,5,4,5,1,4,5,5
+C02,Aston Villa,2026/27,4,3,3,4,5,4,4,4,3,4,3,4,3,5,2,4,4,3
+C03,Bournemouth,2026/27,4,2,2,5,3,1,1,2,1,3,3,3,5,2,4,2,2,2
+C04,Brentford,2026/27,3,2,3,4,5,1,1,3,1,5,2,2,5,3,5,2,2,1
+C05,Brighton & Hove Albion,2026/27,4,5,2,2,4,1,1,3,2,4,4,3,5,4,4,3,2,2
+C06,Chelsea,2026/27,4,4,3,3,4,4,4,3,5,2,5,5,4,2,1,4,5,4
+C07,Coventry City,2026/27,4,3,2,3,3,2,2,4,1,5,3,2,3,4,5,2,2,1
+C08,Crystal Palace,2026/27,2,2,4,4,4,1,2,5,2,5,5,3,4,1,4,3,2,2
+C09,Everton,2026/27,2,2,5,3,2,4,4,5,3,5,3,3,3,3,3,5,3,2
+C10,Fulham,2026/27,3,4,3,2,3,2,1,2,2,4,4,2,3,2,3,2,2,1
+C11,Hull City,2026/27,2,2,4,4,3,1,1,3,1,4,2,2,3,2,5,2,2,1
+C12,Ipswich Town,2026/27,3,3,3,3,3,3,2,4,1,5,3,2,3,2,5,3,2,1
+C13,Leeds United,2026/27,3,3,3,3,4,4,3,5,3,5,3,3,3,4,3,5,4,2
+C14,Liverpool,2026/27,4,4,2,5,3,5,5,5,5,4,4,5,3,3,1,5,5,5
+C15,Manchester City,2026/27,5,5,3,2,4,3,5,2,5,2,4,5,3,3,1,4,5,5
+C16,Manchester United,2026/27,4,3,2,4,3,5,5,4,5,3,5,5,2,1,1,5,5,4
+C17,Newcastle United,2026/27,4,3,2,4,3,3,3,5,3,5,3,5,2,3,2,4,4,3
+C18,Nottingham Forest,2026/27,3,2,4,5,4,4,3,4,2,4,2,4,2,1,3,3,3,2
+C19,Sunderland,2026/27,2,2,4,4,3,3,3,5,2,5,5,2,5,3,4,5,3,1
+C20,Tottenham Hotspur,2026/27,5,5,2,2,2,4,3,3,4,3,4,4,3,2,2,5,4,3

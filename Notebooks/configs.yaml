@@ -1,0 +1,45 @@
+Club_Features:
+- attacking_style
+- possession_orientation
+- defensive_orientation
+- counterattacking_style
+- tactical_flexibility
+- historical_prestige
+- historical_success
+- fan_culture
+- global_popularity
+- community_identity
+- youth_development
+- financial_ambition
+- squad_building_philosophy
+- managerial_stability
+- underdog_identity
+- rivalry_intensity
+- expectation_pressure
+- trophy_expectations
+Targets:
+- preference_compatibility_score
+- predicted_affinity
+- synthetic_relevance_label
+User_Features:
+- attacking_preference
+- possession_preference
+- defensive_preference
+- counterattacking_preference
+- tactical_flexibility_preference
+- history_importance
+- fan_culture_importance
+- community_importance
+- global_recognition_importance
+- youth_development_importance
+- financial_ambition_preference
+- underdog_preference
+- winning_importance
+- tolerance_for_losing
+- rivalry_interest
+- expectation_pressure_tolerance
+- emotional_investment
+- loyalty_preference
+- preferred_club_size
+- domestic_interest
+- european_interest
